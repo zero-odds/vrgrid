@@ -1,5 +1,6 @@
-import os
 import glob
+import os
+
 import numpy as np
 
 # Path to the SemanticKITTI sequence labels (JP is downloading this to data/)
